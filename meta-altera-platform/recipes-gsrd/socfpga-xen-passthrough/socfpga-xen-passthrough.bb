@@ -13,7 +13,7 @@ SRC_URI = "${XEN_DTB_REPO};protocol=${XEN_DTB_PROT};branch=${XEN_DTB_BRANCH}"
 DEPENDS += "dtc-native"
 
 # Use MACHINE_STRIP for xen-passthrough example directories
-# (e.g., agilex5e_013b, agilex5e -> agilex5; agilex3 -> agilex3)
+# (e.g., agilex5e-013b, agilex5e -> agilex5; agilex3 -> agilex3)
 # agilex7 examples live under the legacy "agilex" directory upstream
 XEN_PASSTHROUGH_DIR = "${@'agilex' if d.getVar('MACHINE') == 'agilex7' else d.getVar('MACHINE_STRIP')}"
 

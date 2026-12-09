@@ -19,10 +19,10 @@ case $MACHINE in
 agilex5e)
 	DEVKIT_NAME="Agilex5 SoC Development Kit"
 	;;
-agilex5e_013b)
+agilex5e-013b)
 	DEVKIT_NAME="Agilex5 SoC Development Kit"
 	;;
-agilex5e_de25)
+agilex5e-de25)
 	DEVKIT_NAME="Agilex5 SoC Development Kit"
 	;;
 agilex3)
