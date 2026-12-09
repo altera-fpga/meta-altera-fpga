@@ -27,6 +27,8 @@ B = "${WORKDIR}/build"
 
 RPROVIDES:${PN} = "u-boot"
 
-SRC_URI = "${UBOOT_REPO};protocol=${UBOOT_PROT};branch=${UBOOT_BRANCH}"
+SRC_URI = "${UBOOT_REPO};protocol=${UBOOT_PROT};branch=${UBOOT_BRANCH} \
+           file://0001-Add-support-for-OpenSSL-Provider-API.patch \
+           "
 
 require ${COREBASE}/meta/recipes-bsp/u-boot/u-boot.inc

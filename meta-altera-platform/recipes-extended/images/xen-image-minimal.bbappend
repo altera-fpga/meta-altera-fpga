@@ -5,6 +5,7 @@ IMAGE_INSTALL:remove = " \
     packagegroup-core-multimedia \
     kernel-module-xt-comment \
     kernel-module-xt-masquerade \
+    qemu \
 "
 
 # Add packages required for Xen Dom0 testing and validation
